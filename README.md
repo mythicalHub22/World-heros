@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./client/public/virtualpangea/98.png" alt="Banner" width="100%" />
+  <img src="./client/public/virtualpangea/002.png" alt="Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -149,8 +149,8 @@ yarn install
 ## Start Backend
 
 ```bash
-cd server
-npm run dev
+cd world-new
+npm start
 ```
 
 ---
@@ -159,9 +159,13 @@ npm run dev
 
 ```bash
 cd client
-npm run dev
+npm i
 ```
 
+```bash
+
+npm start
+```
 ---
 
 # 🌐 Access Application
@@ -180,12 +184,6 @@ http://localhost:7777
 
 ---
 
-# 🔗 Wallet Integration
-
-supports:
-
-- MetaMask Wallet
-- Coinbase Wallet
 
 Players can securely:
 
@@ -226,18 +224,7 @@ Players can securely:
 +----------------------+
 ```
 
----
 
-# 🔐 Security
-
-This follows modern Web3 security practices:
-
-- Wallet-based authentication
-- Encrypted sessions
-- Protected APIs
-- Smart contract verification
-- Rate limiting
-- Infrastructure security
 
 ---
 
@@ -260,42 +247,6 @@ This follows modern Web3 security practices:
 
 Contributions are welcome.
 
-## Steps
-
-1. Fork repository
-2. Create feature branch
-
-```bash
-git checkout -b feature/amazing-feature
-```
-
-3. Commit changes
-
-```bash
-git commit -m "Add amazing feature"
-```
-
-4. Push branch
-
-```bash
-git push origin feature/amazing-feature
-```
-
-5. Open Pull Request
-
----
-
-# 📄 License
-
-MIT License
-
----
-
-# 👨‍💻 Developer
-
-Built with passion by the Our Team.
-
----
 
 # 🙏 Acknowledgements
 
